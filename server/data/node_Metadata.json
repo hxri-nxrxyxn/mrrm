@@ -1,0 +1,54 @@
+[
+  {
+    "nodeId": "kidangoor-001",
+    "locationName": "Kidangoor CWC",
+    "latitude": 9.675,
+    "longitude": 76.60278,
+    "yellow_alert": 6,
+    "orange_alert": 7,
+    "red_alert": 8.75,
+    "otherMetadata": {
+      "type": null,
+      "description": "Southern Western River Division(SWRD)"
+    }
+  },
+  {
+    "nodeId": "kidangoor-004",
+    "locationName": "Kidangoor",
+    "latitude": 9.671577,
+    "longitude": 76.602354,
+    "yellow_alert": 6,
+    "orange_alert": 7,
+    "red_alert": 8.75,
+    "otherMetadata": {
+      "type": null,
+      "description": null
+    }
+  },
+  {
+    "nodeId": "poonjar-001",
+    "locationName": "Poonjar",
+    "latitude": 9.672320,
+    "longitude": 76.800154,
+    "yellow_alert": 4,
+    "orange_alert": 6,
+    "red_alert": 10,
+    "otherMetadata": {
+      "type": null,
+      "description": null
+    }
+  },
+  {
+    "nodeId": "test-000",
+    "locationName": "test",
+    "latitude": 9.710301,
+    "longitude": 76.681433,
+    "yellow_alert": 1,
+    "orange_alert": 2,
+    "red_alert": 3,
+    "otherMetadata": {
+      "type": null,
+      "description": null
+    }
+  }
+]
